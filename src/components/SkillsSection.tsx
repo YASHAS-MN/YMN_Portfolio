@@ -133,8 +133,7 @@ export default function SkillsSection() {
                 <span style={{ color:"rgba(143,131,163,0.5)" }}>import </span>
                 <span style={{ color:"rgba(143,131,163,0.5)" }}>{"{ "}</span>
                 <span className="font-semibold" style={{ color:"#8b5cf6" }}>{group.importAlias}</span>
-                <span style={{ color:"rgba(143,131,163,0.5)" }}>{" } from "}</span>
-                <span style={{ color:"#6d28d9" }}>&#39;{group.category}&#39;</span>
+                <span style={{ color:"rgba(143,131,163,0.5)" }}>{" }"}</span>
               </code>
 
               <div className="flex flex-wrap gap-3" role="list" aria-label={`${group.category} skills`}>

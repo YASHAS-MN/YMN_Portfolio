@@ -3,7 +3,8 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
-import { Mail, ArrowRight, Download, X } from "lucide-react";
+import { Mail, ArrowRight, X } from "lucide-react";
+import ResumeDownload from "./ResumeDownload";
 import { GraduationCap, Award, Heart } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./BrandIcons";
 
@@ -12,6 +13,7 @@ const BODY_FONT = "var(--font-space-grotesk), 'Space Grotesk', ui-sans-serif, sy
 
 // --- Data --------------------------------------------------------------------
 const certifications = [
+  "NPTEL - Cloud Computing (2026) · 85% · Elite + Silver",
   "NPTEL - Data Science for Engineers",
   "NPTEL - Knowledge Management",
   "HackerRank - Software Engineering",
@@ -199,6 +201,7 @@ function CertificationsDetails() {
       <div>
         <h4 className="info-modal-subheading">NPTEL</h4>
         <ul className="info-modal-list">
+          <li><strong>Cloud Computing</strong> — 2026 · <strong>85/100 · Elite + Silver</strong></li>
           <li><strong>Knowledge Management</strong> — 2025 · <strong>66/100 · Elite</strong></li>
           <li><strong>Data Science for Engineers</strong> — 2025 · <strong>75/100 · Elite + Silver</strong></li>
         </ul>
@@ -317,10 +320,7 @@ export default function About() {
                 View Projects
                 <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform duration-200" aria-hidden="true" />
               </a>
-              <a href="/resume.pdf" download="YashasMN_Resume.pdf" className="about-action-btn about-action-btn-secondary" id="about-resume">
-                <Download size={16} aria-hidden="true" />
-                Resume
-              </a>
+              <ResumeDownload className="about-action-btn about-action-btn-secondary" id="about-resume" iconSize={16} />
               <div className="flex items-center gap-3">
                 {[
                   { href:"https://github.com/YASHAS-MN",     label:"GitHub",   icon:<GithubIcon size={18} />   },
