@@ -14,11 +14,13 @@ function TagPill({ tag }: { tag: string }) {
 }
 
 const REPO_SLUG: Record<string, string> = {
-  sentinel:      "Senitel",
+  strix:         "Strix",
   snapfix:       "SnapFix",
   nebulaverse:   "NebulaVerse",
   "golden-hour": "Golden-hour",
-  privwatch:     "PrivWatch",
+  privwatch:     "PrivWatch4.0",
+  mnemosyne:     "Mnemosyne",
+  orangefox:     "OrangeFox",
 };
 
 // ─── Collapsed card — grid view ───────────────────────────────────────────────
